@@ -1,0 +1,2 @@
+"dataset","n","threshold","TP","TN","FP","FN","accuracy","sensitivity","specificity","precision","balanced_accuracy","F1"
+"Bangladesh grouped nested CV",245,NA,90,96,32,27,0.759183673469388,0.769230769230769,0.75,0.737704918032787,0.759615384615385,0.753138075313807

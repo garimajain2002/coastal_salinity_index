@@ -1,0 +1,59 @@
+source,source_table,observation_id,observation_group,observation_date,location_context,EC1_2_dS_m,EC1_2_5_dS_m,EC1_5_dS_m,ECe_dS_m,primary_analysis,quality_flag,notes
+Haldar_et_al_2021,Table_2,S01,S01,,Coastal_West_Bengal,,1.98,1.06,5.42,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S02,S02,,Coastal_West_Bengal,,1.84,0.96,4.96,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S03,S03,,Coastal_West_Bengal,,1.78,1.04,5.27,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S04,S04,,Coastal_West_Bengal,,1.92,1.11,5.54,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S05,S05,,Coastal_West_Bengal,,1.88,0.92,5.20,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S06,S06,,Coastal_West_Bengal,,1.55,1.00,5.60,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S07,S07,,Coastal_West_Bengal,,1.68,1.02,5.20,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S08,S08,,Coastal_West_Bengal,,1.48,1.10,5.57,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S09,S09,,Coastal_West_Bengal,,2.12,1.28,6.10,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S10,S10,,Coastal_West_Bengal,,2.32,1.43,6.52,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S11,S11,,Coastal_West_Bengal,,2.16,1.23,5.64,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S12,S12,,Coastal_West_Bengal,,1.32,0.51,2.92,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S13,S13,,Coastal_West_Bengal,,2.28,1.35,6.88,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S14,S14,,Coastal_West_Bengal,,3.11,1.49,8.20,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S15,S15,,Coastal_West_Bengal,,3.55,1.93,10.26,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S16,S16,,Coastal_West_Bengal,,4.22,2.21,11.54,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S17,S17,,Coastal_West_Bengal,,3.90,1.93,10.42,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S18,S18,,Coastal_West_Bengal,,5.54,3.04,15.20,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S19,S19,,Coastal_West_Bengal,,1.72,1.11,6.24,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S20,S20,,Coastal_West_Bengal,,3.11,1.32,6.80,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S21,S21,,Coastal_West_Bengal,,4.52,3.12,15.68,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S22,S22,,Coastal_West_Bengal,,5.12,4.27,20.80,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S23,S23,,Coastal_West_Bengal,,3.55,2.28,11.34,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S24,S24,,Coastal_West_Bengal,,2.83,2.48,11.22,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Haldar_et_al_2021,Table_2,S25,S25,,Coastal_West_Bengal,,2.95,1.83,10.32,yes,none,Paired laboratory measurements; EC1:2 was not measured
+Raba_et_al_2017,Table_2,Inside_2015-03-01,inside_polder,2015-03-01,Paikgachha_Khulna,2.88,,1.85,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-03-15,inside_polder,2015-03-15,Paikgachha_Khulna,1.77,,1.39,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-03-31,inside_polder,2015-03-31,Paikgachha_Khulna,2.29,,1.26,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-04-15,inside_polder,2015-04-15,Paikgachha_Khulna,2.50,,1.42,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-05-15,inside_polder,2015-05-15,Paikgachha_Khulna,3.01,,1.63,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-05-31,inside_polder,2015-05-31,Paikgachha_Khulna,3.00,,1.02,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Inside_2015-06-15,inside_polder,2015-06-15,Paikgachha_Khulna,2.79,,1.55,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-03-01,outside_polder,2015-03-01,Paikgachha_Khulna,7.10,,4.14,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-03-15,outside_polder,2015-03-15,Paikgachha_Khulna,5.86,,2.88,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-03-31,outside_polder,2015-03-31,Paikgachha_Khulna,7.15,,3.48,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-04-15,outside_polder,2015-04-15,Paikgachha_Khulna,4.99,,2.79,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-05-15,outside_polder,2015-05-15,Paikgachha_Khulna,5.79,,3.06,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-05-31,outside_polder,2015-05-31,Paikgachha_Khulna,9.79,,4.90,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_2,Outside_2015-06-15,outside_polder,2015-06-15,Paikgachha_Khulna,4.05,,1.97,,supportive,temporal_cluster,Temporal mean; repeated observations within setting
+Raba_et_al_2017,Table_4,Hatbari_1,Hatbari_1,2015-03-20,Paikgachha_Khulna,3.13,,1.03,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Hatbari_2,Hatbari_2,2015-03-20,Paikgachha_Khulna,3.70,,1.67,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Kainmuk,Kainmuk,2015-03-20,Paikgachha_Khulna,14.65,,4.60,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Darunmallik,Darunmallik,2015-03-20,Paikgachha_Khulna,4.47,,1.83,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Noyai,Noyai,2015-03-20,Paikgachha_Khulna,6.96,,2.07,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Kalinagar,Kalinagar,2015-03-20,Paikgachha_Khulna,4.13,,1.07,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Horinkhola,Horinkhola,2015-03-20,Paikgachha_Khulna,9.85,,3.29,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Sanerberi,Sanerberi,2015-03-20,Paikgachha_Khulna,2.44,,5.74,,no,possible_table_error,Reported EC1:5 exceeds EC1:2 and conflicts with article text; retained unchanged for sensitivity analysis
+Raba_et_al_2017,Table_4,Telekhali_1,Telekhali_1,2015-03-20,Paikgachha_Khulna,4.08,,1.68,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Telekhali_2,Telekhali_2,2015-03-20,Paikgachha_Khulna,2.02,,0.49,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Shahidkhali,Shahidkhali,2015-03-20,Paikgachha_Khulna,3.66,,0.76,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Fulbari_1,Fulbari_1,2015-03-20,Paikgachha_Khulna,3.83,,2.32,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Fulbari_2,Fulbari_2,2015-03-20,Paikgachha_Khulna,2.29,,0.96,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Bigordana_1,Bigordana_1,2015-03-20,Paikgachha_Khulna,2.45,,1.27,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Bigordana_2,Bigordana_2,2015-03-20,Paikgachha_Khulna,3.74,,1.02,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Bigordana_3,Bigordana_3,2015-03-20,Paikgachha_Khulna,3.83,,2.32,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Gobipagla,Gobipagla,2015-03-20,Paikgachha_Khulna,2.86,,0.64,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Noldanga_1,Noldanga_1,2015-03-20,Paikgachha_Khulna,3.21,,1.09,,yes,none,Crop-field mean
+Raba_et_al_2017,Table_4,Noldanga_2,Noldanga_2,2015-03-20,Paikgachha_Khulna,2.54,,0.71,,yes,none,Crop-field mean

@@ -1,8 +1,0 @@
-<PAMDataset>
-  <PAMRasterBand band="1">
-    <Description>Band_6</Description>
-    <Metadata>
-      <MDI key="BandName">Band_6</MDI>
-    </Metadata>
-  </PAMRasterBand>
-</PAMDataset>

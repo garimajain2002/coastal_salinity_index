@@ -1,0 +1,2 @@
+"dataset","n","positives","negatives","ROC_AUC","CI95_lower","CI95_upper","use"
+"India spatial evaluation",21,6,15,0.988888888888889,0.958091026125563,1,"Untouched India spatial evaluation; not used for fitting or threshold selection"

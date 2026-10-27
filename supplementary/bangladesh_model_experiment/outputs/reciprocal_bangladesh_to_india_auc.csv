@@ -1,0 +1,2 @@
+"dataset","n","positives","negatives","ROC_AUC","CI95_lower","CI95_upper"
+"Frozen Bangladesh model to India",108,32,76,0.739720394736842,0.638047581091522,0.841393208382162

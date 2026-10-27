@@ -1,0 +1,2 @@
+"dataset","n","threshold","TP","TN","FP","FN","accuracy","sensitivity","specificity","precision","balanced_accuracy","F1"
+"Frozen Bangladesh model to India",108,0.535,25,40,36,7,0.601851851851852,0.78125,0.526315789473684,0.409836065573771,0.653782894736842,0.537634408602151

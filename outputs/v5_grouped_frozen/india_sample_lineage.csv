@@ -1,0 +1,114 @@
+"Name","EC_lab","Grid_Cell_ID","Land_cover","has_extracted_predictors","exclusion_reason","above_operational_cutoff"
+"T-S19_20240219",8127,"T33","Abandoned aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"C-S43_20240304",3826,"C51","Abandoned field, no agricultural use",TRUE,"Included in modelling dataset",TRUE
+"C-S27_20240215",2260,"C12","Abandoned rice field turned wetland",TRUE,"Included in modelling dataset",TRUE
+"T-S28_20240219",5508,"T31","Dried aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S03_20240217",2125,"T25","Drying aquaculture pond",FALSE,"Excluded: active/mixed aquaculture class",TRUE
+"T-S06_20240217",2089,"T25","Drying aquaculture pond",FALSE,"Excluded: active/mixed aquaculture class",TRUE
+"T-S07_20240217",6410,"T23","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S17_20240218",8242,"T52","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S23_20240219",2228,"T33","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S27_20240219",2042,"T32","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S35_20240220",5108,"T14","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S36_20240220",5005,"T13","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S38_20240220",5745,"T23","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S41_20240220",6542,"T12","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S42_20240220",5648,"T12","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S34_20240220",2642,"T14","Fallow field",TRUE,"Included in modelling dataset",TRUE
+"C-S17_20240214",380.6,"C33","Fallow rice and grazing field",TRUE,"Included in modelling dataset",FALSE
+"C-S02_20240213",678.2,"C14","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S04_20240213",370,"C35","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S07_20240213",98.1,"C44","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S08_20240213",177.3,"C43","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S09_20240213",283.9,"C43","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S20_20240214",739.2,"C22","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S21_20240215",937.2,"C13","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S22_20240215",1633,"C14","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S24_20240215",1338,"C23","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S25_20240215",1849,"C12","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S26_20240215",1993,"C12","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"C-S28_20240215",1991,"C11","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"C-S29_20240216",217.7,"C25","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S30_20240216",306.6,"C25","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S38_20240304",1647,"C53","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S39_20240304",348.2,"C53","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S41_20240304",1643,"C52","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S42_20240304",1556,"C52","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S45_20240304",562.8,"C42","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S46_20240304",201,"C41","Fallow rice field",FALSE,"Excluded: active/mixed aquaculture class",FALSE
+"C-S51_20240305",930.8,"C31","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S01_20240217",1245,"T35","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S02_20240217",756.4,"T25","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S04_20240217",2745,"T24","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S05_20240217",4485,"T23","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S08_20240218",924.4,"T55","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S14_20240218",1669,"T42","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S15_20240218",1428,"T53","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S20_20240219",578.3,"T35","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S21_20240219",6652,"T34","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S22_20240219",753.6,"T34","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S30_20240219",2125,"T43","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S31_20240220",1585,"T25","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S37_20240220",2445,"T13","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S43_20240220",1133,"T21","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S47_20240306",229.8,"T44","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S55_20240306",4530,"T24","Fallow rice field",FALSE,"Excluded: active/mixed aquaculture class",TRUE
+"C-S01_20240213",488,"C15","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S06_20240213",891.1,"C44","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S12_20240214",478.7,"C24","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S13_20240214",181.8,"C34","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S14_20240214",513,"C34","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S15_20240214",1080,"C33","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S16_20240214",786,"C33","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S18_20240214",1229,"C23","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S19_20240214",418.4,"C22","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S23_20240215",1448,"C13","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S32_20240216",263.5,"C45","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S33_20240216",268.5,"C55","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S34_20240216",264.4,"C55","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S35_20240216",181.8,"C55","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S37_20240304",127.8,"C54","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"T-S10_20240218",130.8,"T44","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"T-S11_20240218",405.1,"T54","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S03_20240213",504.4,"C24","Former agricultural land",TRUE,"Included in modelling dataset",FALSE
+"C-S31_20240216",650.7,"C45","Genda Phool'/ Marigold garden",TRUE,"Included in modelling dataset",FALSE
+"C-S05_20240213",515.2,"C35","No agricultural use, no surrounding built-up",TRUE,"Included in modelling dataset",FALSE
+"T-S26_20240219",3548,"T32","No agricultural use, no surrounding built-up",TRUE,"Included in modelling dataset",TRUE
+"C-S40_20240304",1452,"C53","Rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S52_20240305",926.6,"C21","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S12_20240218",6372,"T54","Scrapped dry aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S18_20240218",5867,"T54","Scrapped dry aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S24_20240219",3634,"T32","Scrapped dry aquaculture pond",FALSE,"Excluded: active/mixed aquaculture class",TRUE
+"T-S25_20240219",3630,"T32","Scrapped dry aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S40_20240220",5563,"T22","Scrapped dry aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"C-S44_20240304",1787,"C42","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S49_20240306",1777,"T43","Abandoned field, no agricultural use",TRUE,"Included in modelling dataset",FALSE
+"T-S50_20240306",5120,"T42","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S56_20240307",3521,"T21","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"C-S47_20240305",932.6,"C32","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S50_20240305",922.4,"C41","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S54_20240305",1404,"C11","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S55_20240305",3312,"C51","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S13_20240218",1132,"T53","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S46_20240306",547.2,"T45","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S48_20240306",425.5,"T43","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S09_20240218",160.2,"T55","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S48_20240305",321.3,"C32","Rice field",TRUE,"Included in modelling dataset",FALSE
+"C-S49_20240305",816.2,"C31","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S16_20240218",142.4,"T52","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S44_20240220",732.1,"T21","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S29_20240219",5203,"T31","River floodplain",TRUE,"Included in modelling dataset",TRUE
+"T-S57_20240307",1242,"T11","Abandoned field",TRUE,"Included in modelling dataset",FALSE
+"C-S36_20240304",71.1,"C54","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S53_20240305",29.3,"C21","Forest cover",TRUE,"Included in modelling dataset",FALSE
+"T-S51_20240306",1678,"T41","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S54_20240306",3040,"T51","Drying aquaculture pond",TRUE,"Included in modelling dataset",TRUE
+"T-S58_20240307",1329,"T11","Drying aquaculture pond",TRUE,"Included in modelling dataset",FALSE
+"T-S32_20240220",631.7,"T15","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S33_20240220",675.5,"T15","Fallow rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S39_20240220",1986,"T22","Fallow rice field",TRUE,"Included in modelling dataset",TRUE
+"T-S45_20240306",190.8,"T45","Fallow rice, recently planted moong dal",TRUE,"Included in modelling dataset",FALSE
+"C-S10_20240214",139.5,"C15","Other food crop",TRUE,"Included in modelling dataset",FALSE
+"C-S11_20240214",417.2,"C15","Other food crop",TRUE,"Included in modelling dataset",FALSE
+"T-S52_20240306",676.1,"T41","Rice field",TRUE,"Included in modelling dataset",FALSE
+"T-S53_20240306",488.2,"T51","Rice field",TRUE,"Included in modelling dataset",FALSE

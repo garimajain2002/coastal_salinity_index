@@ -1,5 +1,0 @@
-Row Labels,Average of Accuracy_Train,Average of Accuracy_Test
-ANN,0.958192771,0.803333333
-Logistic,0.985662651,0.774761905
-Random Forest,0.992650602,0.881904762
-Grand Total,0.978835341,0.82

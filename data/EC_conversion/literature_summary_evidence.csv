@@ -1,0 +1,6 @@
+source,measure,n,min_dS_m,max_dS_m,mean_dS_m,sd_dS_m,derived_quantity,value,interpretation
+Mandal_et_al_2023,EC1_2,192,0.103,13.85,1.52,1.68,ECe_to_EC1_2_ratio_of_means,2.802631579,Summary-level heuristic; not a fitted paired conversion slope
+Mandal_et_al_2023,ECe,192,0.273,36.34,4.26,4.66,ECe_to_EC1_2_ratio_of_means,2.802631579,Summary-level heuristic; not a fitted paired conversion slope
+Haldar_et_al_2021,EC1_5,25,0.51,4.27,,,published_ECe_slope_with_intercept,4.824,Published equation ECe = 4.824 x EC1:5 + 0.437
+Haldar_et_al_2021,EC1_5,25,0.51,4.27,,,published_ECe_intercept,0.437,Published equation ECe = 4.824 x EC1:5 + 0.437
+Haldar_et_al_2021,EC1_5,25,0.51,4.27,,,published_ECe_zero_intercept_slope,5.035,Published equation ECe = 5.035 x EC1:5

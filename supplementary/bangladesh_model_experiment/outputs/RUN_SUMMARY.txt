@@ -1,0 +1,8 @@
+Bangladesh-specific CoSal diagnostic experiment
+Summary refreshed: 2026-10-19 00:35:13.574948
+Bangladesh observations: 245
+Bangladesh 2 km groups: 213
+Primary EC1:5 cutoff (dS/m): 1.05
+Nested CV ROC AUC: 0.8019
+Nested CV balanced accuracy: 0.7596
+Reciprocal India ROC AUC: 0.7397

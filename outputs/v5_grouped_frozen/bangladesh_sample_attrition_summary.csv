@@ -1,0 +1,5 @@
+"exclusion_reason","n","above_preferred_EC15_cutoff","below_preferred_EC15_cutoff"
+"Excluded: active/mixed aquaculture class",82,68,14
+"Excluded: no valid Landsat SR",21,14,7
+"Excluded: permanent water",1,1,0
+"Included in frozen-model evaluation",245,117,128

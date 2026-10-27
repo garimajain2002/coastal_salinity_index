@@ -1,0 +1,114 @@
+Name,EC,Grid_Cell_ID,Land_cover,Soil_Type,pH,longitude,latitude
+C-S01_20240213,488.0,C15,"Fallow rice, recently planted moong dal",Clayey,6.04,86.48816463,20.2905389
+C-S02_20240213,678.2,C14,Fallow rice field,Clayey,6.61,86.48502376,20.28074281
+C-S03_20240213,504.4,C24,Former agricultural land,Clayey,6.72,86.49552897,20.28751554
+C-S04_20240213,370.0,C35,Fallow rice field,Clayey,6.52,86.51582927,20.30261065
+C-S05_20240213,515.2,C35,"No agricultural use, no surrounding built-up",Clayey,5.6,86.51950892,20.31178813
+C-S06_20240213,891.1,C44,"Fallow rice, recently planted moong dal",Clayey,5.85,86.53607894,20.30484163
+C-S07_20240213,98.1,C44,Fallow rice field,Clayey,5.48,86.54174812,20.29721088
+C-S08_20240213,177.3,C43,Fallow rice field,Clayey,5.31,86.55262213,20.28904515
+C-S09_20240213,283.9,C43,Fallow rice field,Clayey,5.79,86.5566773,20.28345936
+C-S10_20240214,139.5,C15,Other food crop,Sandy clay,6.09,86.47486221,20.29354049
+C-S11_20240214,417.2,C15,Other food crop,Sandy clay,6.01,86.47486221,20.29354049
+C-S12_20240214,478.7,C24,"Fallow rice, recently planted moong dal",Clayey,6.05,86.50656559,20.28049657
+C-S13_20240214,181.8,C34,"Fallow rice, recently planted moong dal",Clayey,6.07,86.51903886,20.28963888
+C-S14_20240214,513.0,C34,"Fallow rice, recently planted moong dal",Clayey,6.42,86.52832869,20.29266156
+C-S15_20240214,1080.0,C33,"Fallow rice, recently planted moong dal",Clayey,4.65,86.53453935,20.28453081
+C-S16_20240214,786.0,C33,"Fallow rice, recently planted moong dal",Clayey,4.86,86.53453935,20.28453081
+C-S17_20240214,380.6,C33,Fallow rice and grazing field,Clayey,5.37,86.53074034,20.27290173
+C-S18_20240214,1229.0,C23,"Fallow rice, recently planted moong dal",Clayey,5.82,86.52743686,20.26543044
+C-S19_20240214,418.4,C22,"Fallow rice, recently planted moong dal",Clayey,5.5,86.52976703,20.25519116
+C-S20_20240214,739.2,C22,Fallow rice field,Clayey,4.89,86.526387,20.248345
+C-S21_20240215,937.2,C13,Fallow rice field,Clayey,5.16,86.50017422,20.26702538
+C-S22_20240215,1633.0,C14,Fallow rice field,Clayey,5.54,86.49177857,20.27155815
+C-S23_20240215,1448.0,C13,"Fallow rice, recently planted moong dal",Clayey,5.59,86.5086785,20.26226129
+C-S24_20240215,1338.0,C23,Fallow rice field,Clayey,6.12,86.5153867,20.26144571
+C-S25_20240215,1849.0,C12,Fallow rice field,Clayey,5.56,86.51087556,20.24488514
+C-S26_20240215,1993.0,C12,Fallow rice field,Clayey,5.67,86.51087556,20.24488514
+C-S27_20240215,2260.0,C12,Abandoned rice field turned wetland,Clayey,5.22,86.51432019,20.23951168
+C-S28_20240215,1991.0,C11,Fallow rice field,Clayey,5.33,86.52165502,20.22923797
+C-S29_20240216,217.7,C25,Fallow rice field,Clayey,5.58,86.49452515,20.29652379
+C-S30_20240216,306.6,C25,Fallow rice field,Clayey,6.44,86.50641438,20.30183428
+C-S31_20240216,650.7,C45,Genda Phool'/ Marigold garden,Clayey,5.66,86.52902171,20.31928957
+C-S32_20240216,263.5,C45,"Fallow rice, recently planted moong dal",Clayey,5.46,86.53155606,20.31583539
+C-S33_20240216,268.5,C55,"Fallow rice, recently planted moong dal",Clayey,5.68,86.54549249,20.31742635
+C-S34_20240216,264.4,C55,"Fallow rice, recently planted moong dal",Clayey,5.69,86.54549249,20.31742635
+C-S35_20240216,181.8,C55,"Fallow rice, recently planted moong dal",Clayey,5.85,86.54678363,20.31663496
+C-S36_20240304,71.1,C54,"Fallow rice, recently planted moong dal",Sandy,5.87,86.560528,20.317511
+C-S37_20240304,127.8,C54,"Fallow rice, recently planted moong dal",Clayey,6.12,86.550694,20.307211
+C-S38_20240304,1647.0,C53,Fallow rice field,Clayey,5.56,86.562317,20.298064
+C-S39_20240304,348.2,C53,Fallow rice field,Clayey,6.1,86.567241,20.29063
+C-S40_20240304,1452.0,C53,Rice field,Clayey,6.49,86.567374,20.29163
+C-S41_20240304,1643.0,C52,Fallow rice field,Clayey,7.13,86.582147,20.281992
+C-S42_20240304,1556.0,C52,Fallow rice field,Clayey,5.99,86.568336,20.281642
+C-S43_20240304,3826.0,C51,"Abandoned field, no agricultural use",Clayey,7.63,86.577279,20.262763
+C-S44_20240304,1787.0,C42,Fallow rice field,Clayey loamy,6.06,86.560115,20.276502
+C-S45_20240304,562.8,C42,Fallow rice field,Clayey,4.85,86.564275,20.262888
+C-S46_20240304,201.0,C41,Fallow rice field,Clayey,5.71,86.563302,20.260063
+C-S47_20240305,932.6,C32,Fallow rice field,Clayey sand,5.0,86.533661,20.260772
+C-S48_20240305,321.3,C32,Rice field,Clayey sand,5.02,86.541619,20.260767
+C-S49_20240305,816.2,C31,Rice field,Clayey sand,5.23,86.55512041317492,20.25557948265039
+C-S50_20240305,922.4,C41,Fallow rice field,Clayey sand,4.97,86.559253,20.252406
+C-S51_20240305,930.8,C31,Fallow rice field,Clayey,5.36,86.559042,20.248372
+C-S52_20240305,926.6,C21,Rice field,Clayey,4.39,86.536122,20.228171
+C-S53_20240305,29.3,C21,Forest cover,Sandy,5.38,86.53586199689761,20.24208506206837
+C-S54_20240305,1404.0,C11,Fallow rice field,Clayey sand,4.81,86.523885,20.233775
+C-S55_20240305,3312.0,C51,Fallow rice field,Clayey sand,5.1,86.580272,20.256336
+T-S01_20240217,1245.0,T35,Fallow rice field,Clayey,4.7,86.40456,20.199636
+T-S02_20240217,756.4,T25,Fallow rice field,Clayey,5.27,86.406187,20.193597
+T-S03_20240217,2125.0,T25,Drying aquaculture pond,Clayey,6.64,86.40816942,20.1912941
+T-S04_20240217,2745.0,T24,Fallow rice field,Clayey,7.32,86.413742,20.185589
+T-S05_20240217,4485.0,T23,Fallow rice field,Clayey,5.02,86.42693319071357,20.17013839566301
+T-S06_20240217,2089.0,T25,Drying aquaculture pond,Clayey,6.77,86.40816942,20.1912941
+T-S07_20240217,6410.0,T23,Drying aquaculture pond,Clayey,5.3,86.4314929,20.1707944
+T-S08_20240218,924.4,T55,Fallow rice field,Clayey,5.68,86.429937,20.229142
+T-S09_20240218,160.2,T55,"Fallow rice, recently planted moong dal",Clayey sand,6.24,86.431783,20.225364
+T-S10_20240218,130.8,T44,"Fallow rice, recently planted moong dal",Clayey,6.37,86.433888,20.217256
+T-S11_20240218,405.1,T54,"Fallow rice, recently planted moong dal",Clayey,6.33,86.441112,20.217196
+T-S12_20240218,6372.0,T54,Scrapped dry aquaculture pond,Clayey,5.69,86.448285,20.218862
+T-S13_20240218,1132.0,T53,Fallow rice field,Clayey sand,6.9,86.458103,20.215468
+T-S14_20240218,1669.0,T42,Fallow rice field,Clayey,5.9,86.46158,20.193603
+T-S15_20240218,1428.0,T53,Fallow rice field,Clayey,4.93,86.462573,20.205969
+T-S16_20240218,142.4,T52,Rice field,Clayey sand,5.29,86.48265,20.204108
+T-S17_20240218,8242.0,T52,Drying aquaculture pond,Clayey,3.89,86.475319,20.199204
+T-S18_20240218,5867.0,T54,Scrapped dry aquaculture pond,Clayey,5.4,86.448285,20.218862
+T-S19_20240219,8127.0,T33,Abandoned aquaculture pond,Clayey,7.65,86.4388388,20.179974
+T-S20_20240219,578.3,T35,Fallow rice field,Clayey,6.53,86.418042,20.20604
+T-S21_20240219,6652.0,T34,Fallow rice field,Clayey,6.33,86.423522,20.197654
+T-S22_20240219,753.6,T34,Fallow rice field,Clayey,5.4,86.43112779,20.18942148
+T-S23_20240219,2228.0,T33,Drying aquaculture pond,Clayey,6.72,86.43064398,20.18276941
+T-S24_20240219,3634.0,T32,Scrapped dry aquaculture pond,Clayey,7.28,86.451298,20.16944585
+T-S25_20240219,3630.0,T32,Scrapped dry aquaculture pond,Clayey,7.29,86.45154744,20.1693722
+T-S26_20240219,3548.0,T32,"No agricultural use, no surrounding built-up",Clayey,7.07,86.45162556,20.16937315
+T-S27_20240219,2042.0,T32,Drying aquaculture pond,Clayey,8.53,86.45728335,20.16619354
+T-S28_20240219,5508.0,T31,Dried aquaculture pond,Clayey,4.78,86.46831125,20.16657781
+T-S29_20240219,5203.0,T31,River floodplain,Clayey sand,7.45,86.47331692,20.16734605
+T-S30_20240219,2125.0,T43,Fallow rice field,Clayey,4.83,86.4481293,20.19125005
+T-S31_20240220,1585.0,T25,Fallow rice field,Clayey,6.68,86.397681,20.193777
+T-S32_20240220,631.7,T15,Fallow rice field,Sandy clay,4.6,86.38565864,20.18121358
+T-S33_20240220,675.5,T15,Fallow rice field,Sandy clay,4.83,86.38320442,20.1736976
+T-S34_20240220,2642.0,T14,Fallow field,Clayey,5.7,86.401357,20.159767
+T-S35_20240220,5108.0,T14,Drying aquaculture pond,Clayey,7.08,86.40380245,20.15972208
+T-S36_20240220,5005.0,T13,Drying aquaculture pond,Clayey,6.68,86.4156206,20.15751797
+T-S37_20240220,2445.0,T13,Fallow rice field,Clayey,6.28,86.42381441,20.15491379
+T-S38_20240220,5745.0,T23,Drying aquaculture pond,Clayey,6.9,86.42955031,20.16116797
+T-S39_20240220,1986.0,T22,Fallow rice field,Sandy clay,5.08,86.436782,20.158663
+T-S40_20240220,5563.0,T22,Scrapped dry aquaculture pond,Clayey,4.68,86.44393038538449,20.15300246115757
+T-S41_20240220,6542.0,T12,Drying aquaculture pond,Clayey,7.12,86.44368,20.147453
+T-S42_20240220,5648.0,T12,Drying aquaculture pond,Clayey,6.81,86.44029289,20.14527032
+T-S43_20240220,1133.0,T21,Fallow rice field,Clayey,6.05,86.451475,20.149343
+T-S44_20240220,732.1,T21,Rice field,Clayey sand,5.09,86.456429,20.144137
+T-S45_20240306,190.8,T45,"Fallow rice, recently planted moong dal",Sandy clay,5.34,86.41303,20.22194
+T-S46_20240306,547.2,T45,Fallow rice field,Clayey sand,4.66,86.422463,20.213353
+T-S47_20240306,229.8,T44,Fallow rice field,Clayey,5.74,86.433988,20.204216
+T-S48_20240306,425.5,T43,Fallow rice field,Clayey sand,5.48,86.455467,20.19669
+T-S49_20240306,1777.0,T43,"Abandoned field, no agricultural use",Clayey sand,5.58,86.45538,20.19629
+T-S50_20240306,5120.0,T42,Drying aquaculture pond,Clayey sand,6.47,86.468984,20.185233
+T-S51_20240306,1678.0,T41,Rice field,Sandy,5.11,86.478092,20.1793
+T-S52_20240306,676.1,T41,Rice field,Sandy clay,6.31,86.481991,20.180404
+T-S53_20240306,488.2,T51,Rice field,Sandy clay,6.82,86.488314,20.189194
+T-S54_20240306,3040.0,T51,Drying aquaculture pond,Sandy clay,8.25,86.497035,20.1888
+T-S55_20240306,4530.0,T24,Fallow rice field,Clayey,4.98,86.406618,20.17669
+T-S56_20240307,3521.0,T21,Drying aquaculture pond,Clayey sand,4.58,86.46083333333334,20.13850277777778
+T-S57_20240307,1242.0,T11,Abandoned field,Sandy,6.1,86.46293,20.135862
+T-S58_20240307,1329.0,T11,Drying aquaculture pond,Sandy clay,7.13,86.46279166666667,20.136125

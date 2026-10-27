@@ -1,0 +1,4 @@
+Exact interventional SHAP values for the frozen CoSal stacked ensemble.
+The empirical 87-observation India training distribution is the background.
+All 32 coalitions of the five retained predictors were enumerated.
+SHAP values explain model probabilities and do not establish causal effects.

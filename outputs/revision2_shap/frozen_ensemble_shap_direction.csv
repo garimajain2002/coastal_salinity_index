@@ -1,0 +1,6 @@
+"feature","spearman_feature_shap","interpretation"
+"Green",0.895259463873761,"Descriptive direction of model response; not a causal effect"
+"NBNIR",0.817109594196133,"Descriptive direction of model response; not a causal effect"
+"NDWI",0.589737482672713,"Descriptive direction of model response; not a causal effect"
+"NNIRSWIR1",-0.829399463628179,"Descriptive direction of model response; not a causal effect"
+"SWIR2",-0.928677757821042,"Descriptive direction of model response; not a causal effect"

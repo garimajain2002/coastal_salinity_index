@@ -4,4 +4,13 @@
 .Ruserdata
 .RDataTmp
 *.RData
-*.rds
+archive/
+.agents/
+.codex_tmp/
+.tmp*/
+tmp/
+tmp_*/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+*.tmp

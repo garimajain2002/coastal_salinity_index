@@ -1,0 +1,4 @@
+class,label,n,producer_accuracy,consumer_accuracy
+0,Other land,382,0.9424083769633508,0.9523809523809523
+1,Dry/inactive aquaculture,220,0.9318181818181818,0.9151785714285714
+2,Active/mixed aquaculture,274,0.9598540145985401,0.9598540145985401

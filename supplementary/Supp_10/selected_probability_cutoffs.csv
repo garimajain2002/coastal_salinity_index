@@ -1,0 +1,3 @@
+"EC12_cutoff","probability_cutoff","source"
+1900,0.401,"training-only grouped out-of-fold predictions"
+2000,0.117,"training-only grouped out-of-fold predictions"

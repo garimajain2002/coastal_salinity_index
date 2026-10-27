@@ -1,0 +1,2 @@
+"dataset","n","positives","negatives","ROC_AUC","CI95_lower","CI95_upper","use"
+"Bangladesh frozen India model",245,117,128,0.756443643162393,0.694591072714117,0.818296213610669,"Diagnostic only; not used to fit the model or select the threshold"

@@ -1,0 +1,9 @@
+"model","mtry","cp","size","decay","sigma","C","n.trees","interaction.depth","shrinkage","n.minobsinnode","laplace","usekernel","adjust","k","alpha","lambda"
+"rf",2,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"rpart",NA,0.192307692307692,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nnet",NA,NA,1,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"svmRadial",NA,NA,NA,NA,0.286695840034966,0.25,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"gbm",NA,NA,NA,NA,NA,NA,150,2,0.1,10,NA,NA,NA,NA,NA,NA
+"naive_bayes",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,TRUE,1,NA,NA,NA
+"knn",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,9,NA,NA
+"glmnet",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,1,0.000473055001665031
